@@ -5,7 +5,7 @@ import TodoList from "./components/TodoList";
 export default function App() {
   return (
     <Container maxWidth="sm" sx={{ py: 6 }}>
-      <Typography variant="h5" fontWeight={700} mb={3}>
+      <Typography variant="h5" sx={{fontWeight:700, mb:3}}>
         Todos
       </Typography>
       <AddTodoForm />
